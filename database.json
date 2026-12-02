@@ -106,7 +106,7 @@
   },
   "1574716307153085": {
     "ad_id": "1574716307153085",
-    "duplicate_count": 4,
+    "duplicate_count": 7,
     "date_str": "9 de mar de 2026",
     "hook": "Calçados 24h - Loja Fisca & Online",
     "keyword": "festas"
@@ -173,5 +173,12 @@
     "date_str": "13 de nov de 2026",
     "hook": "A temporada de festas começa com um toque de magia natalina.",
     "keyword": "festas"
+  },
+  "2164644740821563": {
+    "ad_id": "2164644740821563",
+    "duplicate_count": 5,
+    "date_str": "6 de nov de 2026",
+    "hook": "O dólar subiu de novo? Converta para dólares digitais por só 0,5% no ARQ.",
+    "keyword": "ano novo"
   }
 }
