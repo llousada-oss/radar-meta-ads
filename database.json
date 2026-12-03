@@ -176,9 +176,16 @@
   },
   "2164644740821563": {
     "ad_id": "2164644740821563",
-    "duplicate_count": 5,
+    "duplicate_count": 6,
     "date_str": "6 de nov de 2026",
     "hook": "O dólar subiu de novo? Converta para dólares digitais por só 0,5% no ARQ.",
     "keyword": "ano novo"
+  },
+  "2582980778862558": {
+    "ad_id": "2582980778862558",
+    "duplicate_count": 6,
+    "date_str": "25 de nov de 2026",
+    "hook": "Complete seus looks de fim de ano com rasteiras da Torra por apenas R$49,90. Escolha suas favoritas e aproveite!",
+    "keyword": "festas"
   }
 }
