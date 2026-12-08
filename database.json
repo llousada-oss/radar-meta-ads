@@ -67,7 +67,7 @@
     "duplicate_count": 4,
     "date_str": "17 de ago de 2026",
     "hook": "Sofia Santino com Airbnb",
-    "keyword": "final de ano"
+    "keyword": "fim do ano"
   },
   "1310854251067824": {
     "ad_id": "1310854251067824",
@@ -232,9 +232,30 @@
   },
   "2005675906772144": {
     "ad_id": "2005675906772144",
-    "duplicate_count": 5,
+    "duplicate_count": 4,
     "date_str": "9 de nov de 2026",
     "hook": "Preparar sua pronta-entrega com antecedência é o caminho para conquistar grandes lucros no Natal. Monte seus pedidos e comece a faturar. Faç",
     "keyword": "natal"
+  },
+  "3238127879718824": {
+    "ad_id": "3238127879718824",
+    "duplicate_count": 4,
+    "date_str": "13 de nov de 2026",
+    "hook": "O segredo do melhor cartão está em entender qual cartão faz mais sentido para o seu tipo de perfil e para a sua rotina! ✨",
+    "keyword": "ano novo"
+  },
+  "2519554891885823": {
+    "ad_id": "2519554891885823",
+    "duplicate_count": 3,
+    "date_str": "17 de nov de 2026",
+    "hook": "A bolsa Borsetto celebra o espírito das festas, nesta temporada e além.",
+    "keyword": "festas"
+  },
+  "918681661296435": {
+    "ad_id": "918681661296435",
+    "duplicate_count": 4,
+    "date_str": "17 de ago de 2026",
+    "hook": "Sofia Santino com Airbnb",
+    "keyword": "fim do ano"
   }
 }
