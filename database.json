@@ -64,7 +64,7 @@
   },
   "1046885198111995": {
     "ad_id": "1046885198111995",
-    "duplicate_count": 4,
+    "duplicate_count": 2,
     "date_str": "17 de ago de 2026",
     "hook": "Sofia Santino com Airbnb",
     "keyword": "fim do ano"
@@ -326,6 +326,20 @@
     "duplicate_count": 4,
     "date_str": "16 de dez de 2026",
     "hook": "NFL on DAZN com NFL Brasil",
+    "keyword": "fim do ano"
+  },
+  "40999214656330273": {
+    "ad_id": "40999214656330273",
+    "duplicate_count": 5,
+    "date_str": "2 de dez de 2026",
+    "hook": "Chegou a hora de reunir quem você ama, celebrar os reencontros e curtir juntos cada momento especial.",
+    "keyword": "festas"
+  },
+  "1170091235891549": {
+    "ad_id": "1170091235891549",
+    "duplicate_count": 4,
+    "date_str": "16 de dez de 2026",
+    "hook": "Neste fim de ano, fique ainda mais perto de quem importa com a internet rápida e confiável da Starlink.",
     "keyword": "fim do ano"
   }
 }
